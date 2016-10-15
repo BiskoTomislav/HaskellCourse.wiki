@@ -26,7 +26,7 @@ but, since String is a list of characters, we can concatenate it this way
 
 `'H' : "askell"`
 
-## Accessing element of the list with index '!!'
+## Accessing element of the list through index with '!!'
 
 We can access element of the list by index. Indexing starts from 0.
 

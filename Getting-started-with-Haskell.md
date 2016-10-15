@@ -26,5 +26,5 @@ We define our functions in a similar way as values.
 
 `inc n = n + 1`
 
-First, we state function name, then we put function arguments, all separated only with space. After arguments there is equal sign = that is followed with function body. With all that we are trying to avoid parentheses as much as possible, to make it as Haskell as possible.
+First, we state function name, then we put zero, one or more function arguments, all separated with spaces. After arguments there is equal sign = that is followed with function body. While doing all that we are trying to avoid parentheses as much as possible, to make it as Haskellish as possible.
 

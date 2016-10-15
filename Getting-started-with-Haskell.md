@@ -10,4 +10,21 @@ Once file is loaded, Haskell function we put in practice.hs file will be availab
 
 # Defining values and functions
 
-x = 2
+Setting up a value is done as follows
+
+`x = 2`
+
+Now x will be associated with integer value 2 and we can use it as represent of number 2 in our code. For example:
+
+`y = 40 + x` 
+
+In Haskell language functions are first class citizens, which means we can use them in the same way we would expect to use other data types such as integers, floats, strings or our own defined type. 
+
+More precisely we can pass functions as arguments to other functions and get function as return value from another function.
+
+We define our functions in a similar way as values. 
+
+`inc n = n + 1`
+
+First, we state function name, then we put function arguments, all separated only with space. After arguments there is equal sign = that is followed with function body. With all that we are trying to avoid parentheses as much as possible, to make it as Haskell as possible.
+

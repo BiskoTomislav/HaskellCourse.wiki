@@ -1,5 +1,3 @@
-# Defining values and functions
-
 ## Values
 Setting up a value is very simply done as follows
 

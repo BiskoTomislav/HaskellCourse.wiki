@@ -235,7 +235,11 @@ Takes list of Boolean values and returns true if at least on element is True.
 
 ## List comprehension
 
-List comprehensions, list builders, also called set builder notation.
+One more way to build lists is _list comprehensions_, also called list builders or set builder notation.
+
+It is very simple and powerful way of creating lists.
+
+In square brackets we define action done on list elements, we put | sign and then define one or more element generators, usually extracting elements from some list. After that we can define zero, one or more filters that will be applied to elements from generators.
 
 _[action | generator, filter]_
 

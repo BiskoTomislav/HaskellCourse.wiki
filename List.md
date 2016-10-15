@@ -69,3 +69,23 @@ Returns everything but first element of the list
 `listTail = tail "Haskell"`
 
 ``listTail` = tail [1, 2, 3]``
+
+### 'init' function
+
+Returns everything but last element of the list
+
+### 'last' function
+
+Returns last element of the list
+
+### 'take' function
+
+Returns first n elements of the list
+
+### 'drop' function
+
+Drops first n elements of the list and returns list with remaining elements
+
+### 'reverse' function
+
+Returns list in reverse order.

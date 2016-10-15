@@ -1,0 +1,37 @@
+## List definition
+
+One way of defining list is just putting list members separated with comma inside square brackets.
+
+`listOfNumbers = [1, 2, 3]`
+
+All elements in the list must be of the same type. We say that list in Haskell are homogeneous.
+
+### Cons operator
+
+Another way is to use so called _cons_ operator, it is binary operator that on the left side has one element of the list and on the right side has the remaining list.
+
+`listOfNumbers' = (1:(2:(3:[])))`
+
+which is equivalent to
+
+`listOfNumbers'' = 1:2:3:[]`
+
+We can use _cons_ operator to avoid limitation of concatenating character with string, to some extent.
+
+This wont work:
+
+`'H' ++ "askell"`
+
+but, since String is a list of characters, we can concatenate it this way
+
+`'H' : "askell"`
+
+### Accessing element of the list with index
+
+We can access element of the list by index. Indexing starts from 0.
+
+This will yield first element of the list:
+
+`listOfNumbers !! 0`
+
+In Haskell list are represented as trees. We need to consider it when accessing member of the list with index. This operation is more expensive than accessing member of the array data structure with index.

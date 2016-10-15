@@ -6,6 +6,10 @@ One way of defining list is just putting list members separated with comma insid
 
 All elements in the list must be of the same type. We say that list in Haskell are homogeneous.
 
+This wont work in Haskell:
+
+`myList = [1,'a',3]`
+
 ### Cons operator ':'
 
 Another way is to use so called _cons_ operator, it is binary operator that on the left side has one element of the list and on the right side has the remaining list.

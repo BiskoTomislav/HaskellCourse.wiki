@@ -10,7 +10,7 @@ Once file is loaded, Haskell function we put in practice.hs file will be availab
 
 # Defining values and functions
 
-Setting up a value is done as follows
+Setting up a value is very simply done as follows
 
 `x = 2`
 

@@ -35,3 +35,21 @@ This will yield first element of the list:
 `listOfNumbers !! 0`
 
 In Haskell list are represented as trees. We need to consider it when accessing member of the list with index. This operation is more expensive than accessing member of the array data structure with index.
+
+## Operations on the lists
+
+### Concatenation '++'
+
+We can concatenate two list with '++'
+
+`[1, 2, 3] ++ [4, 5, 6]`
+
+### Singleton list
+
+It is useful sometimes to make a list of one single element
+
+`listify x = [x]`
+
+or
+
+`listify' x = x : []`

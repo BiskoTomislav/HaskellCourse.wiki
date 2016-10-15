@@ -6,7 +6,7 @@ One way of defining list is just putting list members separated with comma insid
 
 All elements in the list must be of the same type. We say that list in Haskell are homogeneous.
 
-### Cons operator
+### Cons operator ':'
 
 Another way is to use so called _cons_ operator, it is binary operator that on the left side has one element of the list and on the right side has the remaining list.
 
@@ -26,7 +26,7 @@ but, since String is a list of characters, we can concatenate it this way
 
 `'H' : "askell"`
 
-### Accessing element of the list with index
+## Accessing element of the list with index '!!'
 
 We can access element of the list by index. Indexing starts from 0.
 

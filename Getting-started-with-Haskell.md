@@ -18,13 +18,12 @@ Now x will be associated with integer value 2 and we can use it as represent of 
 
 `y = 40 + x` 
 
-In Haskell language functions are first class citizens, which means we can use them in the same way we would expect to use other data types such as integers, floats, strings or our own defined type. 
-
-More precisely we can pass functions as arguments to other functions and get function as return value from another function.
-
 We define our functions in a similar way as values. 
 
 `inc n = n + 1`
 
 First, we state function name, then we put zero, one or more function arguments, all separated with spaces. After arguments there is equal sign = that is followed with function body. While doing all that we are trying to avoid parentheses as much as possible, to make it as Haskellish as possible.
 
+In Haskell language functions are first class citizens, which means we can use them in the same way we would expect to use other data types such as integers, floats, strings or our own defined type. 
+
+More precisely we can pass functions as arguments to other functions and get function as return value from another function. But more on that later.

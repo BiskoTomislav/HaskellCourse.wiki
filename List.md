@@ -53,3 +53,19 @@ It is useful sometimes to make a list of one single element
 or
 
 `listify' x = x : []`
+
+### 'head' function
+
+Returns first element of the list
+
+`firstLetter = head "Haskell"`
+
+``firstNumber` = head [1, 2, 3]``
+
+### 'tail' function
+
+Returns everything but first element of the list
+
+`listTail = tail "Haskell"`
+
+``listTail` = tail [1, 2, 3]``

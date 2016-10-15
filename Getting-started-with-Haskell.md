@@ -9,3 +9,5 @@ Make file with .hs prefix, for example practice.hs and load it into GHCi with _:
 Once file is loaded, Haskell function we put in practice.hs file will be available for us to play with in GHCi.
 
 # Defining values and functions
+
+x = 2

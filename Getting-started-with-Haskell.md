@@ -1,6 +1,4 @@
-# Programming in Haskell
-
-## Getting started with Haskell
+# Getting started with Haskell
 
 To set up environment on your computer go to [https://www.haskell.org/platform/](https://www.haskell.org/platform/) and follow instructions for your operating system.
 

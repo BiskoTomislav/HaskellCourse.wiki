@@ -1,5 +1,3 @@
-## Strings in Haskell
-
 Strings in Haskell are defined between double quotes:
 
 `name = "Tomislav"`

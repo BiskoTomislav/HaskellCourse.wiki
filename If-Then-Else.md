@@ -18,3 +18,7 @@ Example of if-then-else:
 
 Returning explicitly _True_ or _False_ should be avoided, instead we should return the whole Boolean
 expression, it is more Haskellish. 
+
+### Not equality
+
+_not equal_ sign in Haskell is **/=**

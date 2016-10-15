@@ -1,16 +1,16 @@
-# Strings
+## Strings in Haskell
 
 Strings in Haskell are defined between double quotes:
 
 `name = "Tomislav"`
 
-## Concatenating with ++
+### Concatenating with ++
 
 String concatenation is done with double plus infix function:
 
 `fullName = name ++ " " ++ Bisko`
 
-## Char
+### Char
 
 In Haskell strings are actually lists of characters, single char is of _Char_ type.
 

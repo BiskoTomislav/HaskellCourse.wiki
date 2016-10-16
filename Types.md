@@ -22,3 +22,9 @@ It is a good habit always to provide the type of the function (a "type signature
 
 <pre><code>addPairs :: [(Int, Int)] -> [Int]
 addPairs xs = [ x + y | (x, y) <- xs]</pre></code>
+
+Type annotations are not mandatory, but they are good practice because:
+
+1. Type annotations serve as documentation.
+2. Type annotations help us to clarify what function should actually do, before we even start writing it.
+3. Type annotations enable us to detect type errors: if the type of the definition does not match against the provided type, the compiler will  complain, because the HM system will detect an inconsistency.

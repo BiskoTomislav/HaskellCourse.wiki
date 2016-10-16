@@ -12,4 +12,6 @@ We can check expression or function type in GHCi with ':type' or ':t' command.
 
 `:type 'c'`
 
-This will yield _'c' :: Char_. We got value before :: sign and type name after.
+This will yield 'c' :: Char. We got value before :: sign and type name after.
+
+Functions also have types. Function types will tell us what arguments function expects, of which type and what type function returns.

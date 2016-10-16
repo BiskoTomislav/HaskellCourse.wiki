@@ -15,3 +15,10 @@ We can check expression or function type in GHCi with ':type' or ':t' command.
 This will yield 'c' :: Char. We got value before :: sign and type name after.
 
 Functions also have types. Function types will tell us what arguments function expects, of which type and what type function returns.
+
+## Type annotation
+
+It is a good habit always to provide the type of the function (a "type signature" or a "type annotation") above function definition.
+
+<pre><code>addPairs :: [(Int, Int)] -> [Int]
+addPairs xs = [ x + y | (x, y) <- xs]</pre></code>

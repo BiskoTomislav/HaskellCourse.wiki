@@ -28,3 +28,54 @@ This wont work:
 
 `'H' ++ "askell"`
 
+### 'toUpper' function
+
+Turns character to upper case.
+
+`toUpper 's'`
+
+We need _import Data.Char_ for this function.
+
+### 'isUpper' function
+
+Checks if character is upper case.
+
+`isUpper 's'`
+
+We need _import Data.Char_ for this function.
+
+### 'toLower' function
+
+Turns character to lower case.
+
+`toLower 's'`
+
+We need _import Data.Char_ for this function.
+
+### 'isLower' function
+
+Checks if character is lower case.
+
+`isLower 's'`
+
+We need _import Data.Char_ for this function.
+
+## Tokens
+
+### 'words' function
+
+Splits string into by spaces.
+
+`ws = words "I think we agree, the past is over."`
+
+### 'lines' function
+
+Splits string by lines.
+
+`ls = lines "First line\nSecond line"`
+
+### 'unlines' function
+
+Concatenating lines into a single string:
+
+`stream = unlines ls`

@@ -1,7 +1,7 @@
 Links:
 
-[https://www.fer.unizg.hr/predmet/puh](https://www.fer.unizg.hr/predmet/puh)
+[1][https://www.fer.unizg.hr/predmet/puh](https://www.fer.unizg.hr/predmet/puh)
 
-[http://learnyouahaskell.com/](http://learnyouahaskell.com/)
+[2][http://learnyouahaskell.com/](http://learnyouahaskell.com/)
 
-[http://haskellbook.com/progress.html](http://haskellbook.com/progress.html)
+[3][http://haskellbook.com/progress.html](http://haskellbook.com/progress.html)

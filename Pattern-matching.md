@@ -67,4 +67,4 @@ If we want to 'name' our pattern and access it as a whole later in the function 
 <pre><code>spellFirst :: String -> String
 spellFirst w@(c:_) = toUpper c : " as in " ++ w</pre></code>
 
-In above example we can access whole string thorough w, and first character of the string through c.
+In above example we can access whole string thorough _w_, and first character of the string through _c_.

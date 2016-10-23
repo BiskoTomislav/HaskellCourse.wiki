@@ -56,6 +56,10 @@ For example this will always match:
 leaves ((x, y), (z, w)) = [x, y, z, w]
 </pre></code>
 
+## Underscore pattern '_'
+
+Underscore pattern is the pattern which matches anything without binding.
+
 ## As pattern '@'
 
 If we want to 'name' our pattern and access it as a whole later in the function we can do it with so called as-pattern.

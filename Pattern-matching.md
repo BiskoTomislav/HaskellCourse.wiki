@@ -37,6 +37,8 @@ head' (x:_) = x
 
 Notice that pattern [x,y] matches list with exactly two elements, while pattern (x:y:_) will match list with two or more elements.
 
+We can also do pattern match in list comprehensions.
+
 All patterns within a list comprehension are irrefutable in the sense that they cannot cause an error. If an element doesn't match a pattern, it is simply skipped.
 
 <pre><code>singletonElems :: [[a]] -> [a]
@@ -47,14 +49,14 @@ Irrefutable patterns patterns that will always match, as opposite to refutable p
 
 If all listed patterns are not _irrefutable _, we must make sure that we cover all input cases, that our patterns are **exhaustive**.
 
-"Non-exhaustive patterns" is one of the most common runtime errors in Haskell and one must be very careful for non-exhaustive patterns, specially in recursion.
+"Non-exhaustive patterns" is one of the most common runtime errors in Haskell and one must be very careful for non-exhaustive patterns, specially when dealing with recursion.
 
 For example this will always match:
 <pre><code>leaves :: ((a, a), (a, a)) -> [a]
 leaves ((x, y), (z, w)) = [x, y, z, w]
 </pre></code>
 
-## As pattern
+## As pattern '@'
 
 If we want to 'name' our pattern and access it as a whole later in the function we can do it with so called as-pattern.
 

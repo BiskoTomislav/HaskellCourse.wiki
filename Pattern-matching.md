@@ -1,6 +1,6 @@
 # Clauses with pattern matching
 
-Function type definition followed with definitions for that match specific argument pattern.
+Function type definition followed with different function definitions for different argument pattern.
 
 <pre><code>magicNumber3 :: Int -> String
 magicNumber3 42 = "Yeah!"
@@ -15,6 +15,8 @@ magicNumber x | x == 42   = "Yeah!"
 </pre></code>
 
 ## Order of the pattern definitions
+
+When we call our function, the patterns will be checked from top to bottom until it finds one that matches.
 
 _The most general case should come at the end._
 
@@ -34,6 +36,11 @@ head' (x:_) = x
 </pre></code>
 
 Notice that pattern [x,y] matches list with exactly two elements, while pattern (x:y:_) will match list with two or more elements.
+
+All patterns within a list comprehension are irrefutable in the sense that they cannot cause an error. If an element doesn't match a pattern, it is simply skipped.
+
+<pre><code>singletonElems :: [[a]] -> [a]
+singletonElems xs = [x | [x] <- xs]</pre></code>
 
 ## Irrefutable patterns
 Irrefutable patterns patterns that will always match, as opposite to refutable patterns that might fail to match.

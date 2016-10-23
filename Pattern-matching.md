@@ -14,16 +14,44 @@ magicNumber x | x == 42   = "Yeah!"
               | otherwise = "Nope, try again."
 </pre></code>
 
+## Order of the pattern definitions
+
+_The most general case should come at the end._
+
 ## Pattern matching on tuples
 
 <pre><code>fst' :: (a,b) -> a
 fst' (x,_) = x
 </pre></code>
 
-## Irrefutable patterns
-Patterns that will always match, as opposite to refutable patterns that might fail to match.
+## Pattern matching on lists
 
-For example:
+**Remember**: list is defined as a pair of a head and a tail.
+
+<pre><code>head' :: [a] -> a
+head' []    = error "No head to behead"
+head' (x:_) = x
+</pre></code>
+
+Notice that pattern [x,y] matches list with exactly two elements, while pattern (x:y:_) will match list with two or more elements.
+
+## Irrefutable patterns
+Irrefutable patterns patterns that will always match, as opposite to refutable patterns that might fail to match.
+
+If all listed patterns are not _irrefutable _, we must make sure that we cover all input cases, that our patterns are **exhaustive**.
+
+"Non-exhaustive patterns" is one of the most common runtime errors in Haskell and one must be very careful for non-exhaustive patterns, specially in recursion.
+
+For example this will always match:
 <pre><code>leaves :: ((a, a), (a, a)) -> [a]
 leaves ((x, y), (z, w)) = [x, y, z, w]
 </pre></code>
+
+## As pattern
+
+If we want to 'name' our pattern and access it as a whole later in the function we can do it with so called as-pattern.
+
+<pre><code>spellFirst :: String -> String
+spellFirst w@(c:_) = toUpper c : " as in " ++ w</pre></code>
+
+In above example we can access whole string thorough w, and first character of the string through c.

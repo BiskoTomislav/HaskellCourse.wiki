@@ -26,7 +26,7 @@ maximum' (x:xs)                             -- step
 
 Recurring pattern in the recursive functions: 
 
-<pre><code>foo ...                          <-- base case
+<pre><code>foo ...                          <-- edge case
 foo (x:xs) = f x `operator` foo xs  <-- general case</pre></code>
 
 Very common idiom when doing recursion with lists is to use pattern matching to split a list into a head and a tail.

@@ -98,7 +98,8 @@ Expression can be reduced only after we've reached the base case. This is accomp
 * If there is only one recursive call, and it's invoked 'n' times, then the space complexity will be O(n)
 
 ### Tail recursive functions
-> A recursive function is tail recursive if the final result of the recursive call is the final result of the function itself.  If the result of the recursive call must be further processed (say, by adding 1 to it, or consing another element onto the beginning of it), it is not tail recursive. - Brent Yorgey
+Brent Yorgey
+> A recursive function is tail recursive if the final result of the recursive call is the final result of the function itself.  If the result of the recursive call must be further processed (say, by adding 1 to it, or consing another element onto the beginning of it), it is not tail recursive.
 
 When a recursive call is NOT a part of a larger expression, then no structure is built as we recurse down.
 

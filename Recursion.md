@@ -17,7 +17,7 @@ Example:
 <pre><code>
 maximum' :: (Ord a) => [a] -> a  
 maximum' [] = error "maximum of empty list" -- edge case
-maximum' [x] = x                            -- base case
+maximum' [x] = x                            -- edge case
 maximum' (x:xs)                             -- step
     | x > maxTail = x  
     | otherwise = maxTail  

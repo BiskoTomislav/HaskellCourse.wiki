@@ -48,7 +48,7 @@ incIncList _ []     = []
 incIncList n (x:xs) = x + n : incIncList **(n+1)** xs</pre></code>
 
 ### Wrapper function
-Implemented as recursive step with initial value for context variable. In this way user does not have to provide initial value.
+Implemented as recursive step with initial value for context variable. This way user does not have to provide initial value.
 
 <pre><code>incIncList' :: Num a => [a] -> [a]
 incIncList' xs = inc **0** xs

@@ -34,7 +34,7 @@ Very common idiom when doing recursion with lists is to use pattern matching to 
 `(x:xs)`, `(x:y:xs)` or `(x:y:_)` etc.
 
 ## Structural recursion
-Process a data structure (something we would do using a loop in an imperative language).
+Processing a data structure (something we would do using a loop in an imperative language).
 
 Recurse down the structure by gradually **decomposing** it using **pattern matching**, and **combining** the results
 

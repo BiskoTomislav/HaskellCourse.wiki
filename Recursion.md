@@ -1,4 +1,4 @@
-# Ground rules
+## Ground rules
 
 * Set up edge case(s)
 * Make recursive steps that will move closer to edge step(s)
@@ -28,6 +28,6 @@ Very common idiom when doing recursion with lists is to use pattern matching to 
 
 `(x:xs)`, `(x:y:xs)` or `(x:y:_)` etc.
 
-# Explicitly recursive
+## Explicitly recursive
 
-# Accumulator-style recursive
+## Accumulator-style recursive

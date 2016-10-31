@@ -55,7 +55,7 @@ incIncList' xs = inc **0** xs
   where inc _ []     = []
         inc n (x:xs) = x + n : inc (n+1) xs</pre></code>
 
-## Explicitly recursive
+## Explicitly recursive functions
 Recurse down until we "hit" the base case, and then build up the result incrementally as we return from the recursive calls. 
 
 _The result is built up while on our way back._
@@ -64,7 +64,7 @@ _The result is built up while on our way back._
 fact1 0 = 1
 fact1 x = **x * fact1 (x-1)** -- x has bounded itself to subsequent recursive calls</pre></code>
 
-## Accumulator-style recursive
+## Accumulator-style recursive functions
 Recurse down and **accumulate** the solution incrementally as we descend. When we "hit" the base case, we
 simply return the solution accumulated thus far. 
 

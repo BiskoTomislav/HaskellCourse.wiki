@@ -108,3 +108,5 @@ In this case, we don't even need to store the return address on stack. Instead, 
 There is nothing that is waiting to be computed AFTER the recursive call is completed. The compiler will detect that a function is tail recursive and optimize the code, so called _Tail call optimization_.
 
 * Nothing has to be stored on stack, the space complexity is constant, O(1)
+
+Because Haskell is lazy, the accumulator will not be fully evaluated and might grow gradually in memory, causing a MEMORY LEAKAGE. Using accumulators only makes sense if they are STRICT.

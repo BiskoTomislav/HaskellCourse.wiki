@@ -98,6 +98,8 @@ Expression can be reduced only after we've reached the base case. This is accomp
 * If there is only one recursive call, and it's invoked 'n' times, then the space complexity will be O(n)
 
 ### Tail recursive functions
+> A recursive function is tail recursive if the final result of the recursive call is the final result of the function itself.  If the result of the recursive call must be further processed (say, by adding 1 to it, or consing another element onto the beginning of it), it is not tail recursive. - Brent Yorgey
+
 When a recursive call is NOT a part of a larger expression, then no structure is built as we recurse down.
 
 In this case, we don't even need to store the return address on stack. Instead, we can simply make the recursive call with new parameters. 
@@ -105,5 +107,3 @@ In this case, we don't even need to store the return address on stack. Instead, 
 There is nothing that is waiting to be computed AFTER the recursive call is completed. The compiler will detect that a function is tail recursive and optimize the code, so called _Tail call optimization_.
 
 * Nothing has to be stored on stack, the space complexity is constant, O(1)
-
-> A recursive function is tail recursive if the final result of the recursive call is the final result of the function itself.  If the result of the recursive call must be further processed (say, by adding 1 to it, or consing another element onto the beginning of it), it is not tail recursive. - Brent Yorgey

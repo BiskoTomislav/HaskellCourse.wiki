@@ -78,6 +78,7 @@ fact2 x n = fact2 (x-1) (x*n)           -- nothing is bounded to our recursive c
 
 ## Tail recursion
 
+### Non-tail recursive functions
 When a recursive call is a part of a larger expression (x bounded to recursive call in explicitly recursive example), to be able to compute the value of the expression we first have invoke the recursive function. 
 
 `fact1 x = x * fact1 (x-1)`
@@ -92,4 +93,13 @@ It is only after the recursive call returns that we can compute the value of the
 5 * (4 * (3 * (2 * 1)))         <- Only now we can start calculating the result!
 15</pre></code>
 
-Expression can be reduced only after we've reached the base case. This is accomplished by storing the **context** and the **return address** on **stack** for each recursive call.
+Expression can be reduced only after we've reached the base case. This is accomplished by storing the **context** and the **return address** on **stack** for each recursive call. 
+
+* If there is only one recursive call, and it's invoked 'n' times, then the space complexity will be O(n)
+
+### Tail recursive functions
+When a recursive call is NOT a part of a larger expression, then no structure is built as we recurse down.
+
+In this case, we don't even need to store the return address on stack. Instead, we can simply make the recursive call with new parameters. 
+
+There is nothing that is waiting to be computed AFTER the recursive call is completed. The compiler will detect that a function is tail recursive and optimize the code, so called _Tail call optimization_.

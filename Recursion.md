@@ -109,4 +109,6 @@ There is nothing that is waiting to be computed AFTER the recursive call is comp
 
 * Nothing has to be stored on stack, the space complexity is constant, O(1)
 
+This is usually achived with accumulator-style recursive functions. We pass intermediate result (accumulator) as function argument to each new recursive call.
+
 Because Haskell is lazy, the accumulator will not be fully evaluated and might grow gradually in memory, causing a MEMORY LEAKAGE. Using accumulators only makes sense if they are STRICT.

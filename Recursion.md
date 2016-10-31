@@ -41,7 +41,7 @@ Recurse down the structure by gradually **decomposing** it using **pattern match
 ### Context variables
 Arguments that remain unchanged throughout the recursive calls serve merely to store the state.
 
-If required, we can change the variables in each recursive call.
+But if required, we can change the variables in each recursive call.
 
 <pre><code>incIncList :: Num a => a -> [a] -> [a]
 incIncList _ []     = []

@@ -89,5 +89,5 @@ It is only after the recursive call returns that we can compute the value of the
 5 * (4 * fact1(3))
 5 * (4 * (3 * fact1(2)))
 5 * (4 * (3 * (2 * fact1(1))))
-5 * (4 * (3 * (2 * 1))) <- Only now we can start calculating the result!
+5 * (4 * (3 * (2 * 1)))         <- Only now we can start calculating the result!
 15</pre></code>

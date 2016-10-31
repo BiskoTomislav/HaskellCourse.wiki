@@ -95,6 +95,8 @@ It is only after the recursive call returns that we can compute the value of the
 
 Expression can be reduced only after we've reached the base case. This is accomplished by storing the **context** and the **return address** on **stack** for each recursive call. 
 
+Usually it is explicitly recursive style functions that are non-tail recursive, intermediate result is combined with return value of the subsequent recursion call.
+
 * If there is only one recursive call, and it's invoked 'n' times, then the space complexity will be O(n)
 
 ### Tail recursive functions

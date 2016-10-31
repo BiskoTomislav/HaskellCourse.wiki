@@ -24,10 +24,70 @@ maximum' (x:xs)                             -- step
     where maxTail = maximum' xs             -- recursion call
 </pre></code>
 
+Recurring pattern in the recursive functions: 
+
+<pre><code>foo ...                          <-- base case
+foo (x:xs) = f x `operator` foo xs  <-- general case</pre></code>
+
 Very common idiom when doing recursion with lists is to use pattern matching to split a list into a head and a tail.
 
 `(x:xs)`, `(x:y:xs)` or `(x:y:_)` etc.
 
+## Structural recursion
+Process a data structure (something we would do using a loop in an imperative language).
+
+Recurse down the structure by gradually **decomposing** it using **pattern matching**, and **combining** the results
+
+### Context variables
+Arguments that remain unchanged throughout the recursive calls serve merely to store the state.
+
+If required, we can change the variables in each recursive call.
+
+<pre><code>incIncList :: Num a => a -> [a] -> [a]
+incIncList _ []     = []
+incIncList n (x:xs) = x + n : incIncList **(n+1)** xs</pre></code>
+
+### Wrapper function
+Implemented as recursive step with initial value for context variable. In this way user does not have to provide initial value.
+
+<pre><code>incIncList' :: Num a => [a] -> [a]
+incIncList' xs = inc **0** xs
+  where inc _ []     = []
+        inc n (x:xs) = x + n : inc (n+1) xs</pre></code>
+
 ## Explicitly recursive
+Recurse down until we "hit" the base case, and then build up the result incrementally as we return from the recursive calls. 
+
+_The result is built up while on our way back._
+
+<pre><code>fact1 :: (Eq a, Num a) => a -> a
+fact1 0 = 1
+fact1 x = **x * fact1 (x-1)** -- x has bounded itself to subsequent recursive calls</pre></code>
 
 ## Accumulator-style recursive
+Recurse down and **accumulate** the solution incrementally as we descend. When we "hit" the base case, we
+simply return the solution accumulated thus far. 
+
+_There is no need to go back on all the previous recursive steps._
+
+<pre><code>fact2 :: (Eq a, Num a) => a -> a -> a   -- the second arg. is the accumulator
+fact2 0 n = n
+fact2 x n = fact2 (x-1) (x*n)           -- nothing is bounded to our recursive call</pre></code>
+
+* Accumulator-style definitions are of less complexity (space complexity, but sometimes also time complexity).
+
+## Tail recursion
+
+When a recursive call is a part of a larger expression (x bounded to recursive call in explicitly recursive example), to be able to compute the value of the expression we first have invoke the recursive function. 
+
+`fact1 x = x * fact1 (x-1)`
+
+It is only after the recursive call returns that we can compute the value of the whole expression.
+
+<pre><code>fact1(5)
+5 * fact1(4)
+5 * (4 * fact1(3))
+5 * (4 * (3 * fact1(2)))
+5 * (4 * (3 * (2 * fact1(1))))
+5 * (4 * (3 * (2 * 1))) <- Only now we can start calculating the result!
+15</pre></code>

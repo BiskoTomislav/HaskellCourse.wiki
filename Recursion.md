@@ -91,3 +91,5 @@ It is only after the recursive call returns that we can compute the value of the
 5 * (4 * (3 * (2 * fact1(1))))
 5 * (4 * (3 * (2 * 1)))         <- Only now we can start calculating the result!
 15</pre></code>
+
+Eexpression can be reduced only after we've reached the base case. This is accomplished by storing the **context** and the **return address** on **stack** for each recursive call.

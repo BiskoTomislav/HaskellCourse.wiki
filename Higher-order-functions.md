@@ -23,7 +23,6 @@ We can drop naming argument. No need to write same thing twice.
 Also, the order with which the arguments are defined is relevant. Arguments that vary least should come first.
 
 ### Sections
-
 Partially applying infix functions is done with sections, we put infix function in parenthesis.
 
 `addTwo = (+2) `
@@ -35,3 +34,32 @@ _A higer-order function is a function that returns a function and/or takes a fun
 <pre><code> applyTwice :: (a -> a) -> a -> a
 applyTwice f x = f (f x)
 </code></pre>
+
+### map
+Map is a function often used in functional programming, as arguments it takes a function and a list, it applies function to each element in the list.
+
+<pre><code>map :: (a -> b) -> [a] -> [b]
+map _ []     = []
+map f (x:xs) = f x : map f xs</code></pre>
+
+`uppercaseString' = map toUpper`
+
+### filter
+Filter is a function that takes predicate function and a list as arguments and returns new list with all the elements from the original list for which predicate was true.
+
+<pre><code>filter :: (a -> Bool) -> [a] -> [a]
+filter _ [] = []
+filter p (x:xs)
+  | p x       = x : filter p xs
+  | otherwise = filter p xs</code></pre>
+
+`digits = filter (`elem` ['0'..'9'])`
+
+### Lambda expressions
+With lambda expressions we define anonymous functions.
+
+`\x -> x + 5`
+
+Lambda expressions are useful when we apply it as a higher-order function.
+
+`incList'' = map (\x -> x + 1)`

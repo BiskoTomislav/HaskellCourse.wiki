@@ -31,7 +31,7 @@ Partially applying infix functions is done with sections, we put infix function 
 
 _A higer-order function is a function that returns a function and/or takes a function as argument._
 
-<pre><code> applyTwice :: (a -> a) -> a -> a
+<pre><code>applyTwice :: (a -> a) -> a -> a
 applyTwice f x = f (f x)
 </code></pre>
 
@@ -62,4 +62,4 @@ With lambda expressions we define anonymous functions.
 
 Lambda expressions are useful when we apply it as a higher-order function.
 
-`incList'' = map (\x -> x + 1)`
+`incList' = map (\x -> x + 1)`

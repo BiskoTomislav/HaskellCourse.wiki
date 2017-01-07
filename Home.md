@@ -44,27 +44,47 @@
   5.9. [Fold]()
 
 6. [Custom data types ]()
+
   6.1. [Data Types]()
+
   6.2. [Records ]()
+
   6.3. [Parametrized Types]()
+
   6.4. [Maybe Type]()
+
   6.5. [Fmap ]()
+
   6.6. [Recursive Data Structures]()
+
   6.7. [Deriving Type Class Instances]()
+
   6.8. [Defining Type Class Instances]()
 
 7. [Input/output operations]()
+
   7.1.  [Io Actions]()
+
   7.2.  [Return]()
+
   7.3.  [Where & Let]()
+
   7.4.  [Common Io Functions]()
+
   7.5.  [Reading From Streams]()
+
   7.6.  [Working With Files]()
+
   7.7.  [Exception Handling]()
+
   7.8.  [Environment Variables]()
+
   7.9.  [File System Operations]()
+
   7.10. [Random Number Generator]()
 
 8. [Monads]()
+
 8.1. [Monadic Laws]()
-8.2. [Io Monad]
+
+8.2. [Io Monad]()

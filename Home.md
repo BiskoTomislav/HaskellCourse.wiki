@@ -51,7 +51,7 @@
 
   5.4.  [Higher-Order Functions]()
 
-    5.4.1. [Useful Higher-Order Functions]()
+      5.4.1. [Useful Higher-Order Functions]()
 
   5.5.  [Map ]()
 
@@ -61,7 +61,7 @@
 
   5.8.  [Composition ]()
 
-    5.8.1. [Functions Useful For Composition]()
+     5.8.1. [Functions Useful For Composition]()
 
   5.9. [Fold]()
 

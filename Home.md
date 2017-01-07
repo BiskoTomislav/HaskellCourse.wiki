@@ -51,7 +51,7 @@
 
   5.4.  [Higher-Order Functions]()
 
-      5.4.1. [Useful Higher-Order Functions]()
+   5.4.1. [Useful Higher-Order Functions]()
 
   5.5.  [Map ]()
 

@@ -14,33 +14,55 @@
   1.7. [Tuples]()
 
 2. [Types](https://github.com/BiskoTomislav/HaskellCourse/wiki/)
+
   2.1. [Type Synonyms]()
+
   2.2. [Polymorphic Types]()
+
   2.3. [Type Classes]()
 
 3. [Syntax of functions](https://github.com/BiskoTomislav/HaskellCourse/wiki/)
+
   3.1. [Pattern Matching]()
+
   3.2. [Local Definitions (Where)]()
+
   3.3. [Let ]()
+
   3.4. [Case ]()
 
 4. [Recursive functions]()
+
   4.1. [Accumulators]()
+
   4.2. [Guarded Recursion]()
+
   4.3. [Corecursion ]()
+
   4.4. [Strictness ]()
 
 5. [Higher order functions]()
+
   5.1.  [Curried Form]()
+
   5.2.  [Partial Application]()
+
   5.3.  [Sections ]()
+
   5.4.  [Higher-Order Functions]()
+
     5.4.1. [Useful Higher-Order Functions]()
+
   5.5.  [Map ]()
+
   5.6.  [Filter ]()
+
   5.7.  [Lambda Expressions]()
+
   5.8.  [Composition ]()
+
     5.8.1. [Functions Useful For Composition]()
+
   5.9. [Fold]()
 
 6. [Custom data types ]()
@@ -85,6 +107,6 @@
 
 8. [Monads]()
 
-8.1. [Monadic Laws]()
+  8.1. [Monadic Laws]()
 
-8.2. [Io Monad]()
+  8.2. [Io Monad]()

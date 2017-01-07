@@ -1,12 +1,17 @@
 # Content
 1. [Getting started](https://github.com/BiskoTomislav/HaskellCourse/wiki/Getting-started-with-Haskell)
-  1.1. [Defining Values And Functions]()
-  1.1. [Strings And Characters]()
-  1.1. [If-Then-Else]()
-  1.1. [Guards ]()
-  1.1. [Lists ]()
-  1.1. [List Comprehensions]()
- 1.1. [Tuples]()
+
+  1.2. [Defining Values And Functions]()
+
+  1.3. [Strings And Characters]()
+
+  1.4. [If-Then-Else]()
+
+  1.5. [Guards ]()
+
+  1.6. [Lists ]()
+
+  1.7. [Tuples]()
 
 2. [Types](https://github.com/BiskoTomislav/HaskellCourse/wiki/)
   2.1. [Type Synonyms]()
